@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.16.0](https://github.com/gopad/gopad-infra/compare/v1.15.0...v1.16.0) (2026-12-07)
+
+### Dependencies
+
+* **minor:** update terraform aws to ~> 6.75.0 ([#520](https://github.com/gopad/gopad-infra/issues/520)) ([1eb8cc9](https://github.com/gopad/gopad-infra/commit/1eb8cc915605e36b513b5dddffd598c151c9c839))
+* **minor:** update terraform cloudflare to ~> 5.30.0 ([#521](https://github.com/gopad/gopad-infra/issues/521)) ([6dd11d9](https://github.com/gopad/gopad-infra/commit/6dd11d9ff912c8ce6e0a730ae7e97efc49e0bd9a))
+* **mise:** update dependency prek to v0.6.0 ([#518](https://github.com/gopad/gopad-infra/issues/518)) ([212b470](https://github.com/gopad/gopad-infra/commit/212b4705fbce0e7a39232b804986bf07fcc1f464))
+* **mise:** update dependency prek to v0.6.1 ([#522](https://github.com/gopad/gopad-infra/issues/522)) ([878e673](https://github.com/gopad/gopad-infra/commit/878e6730eb1d6698e94dbe965eff2a1a7dd10dee))
+* **mise:** update dependency terraform to v1.17.3 ([#519](https://github.com/gopad/gopad-infra/issues/519)) ([7778bf1](https://github.com/gopad/gopad-infra/commit/7778bf1f4b97d5c27ee21c4e956e3390221b9e1d))
+
 ## [1.15.0](https://github.com/gopad/gopad-infra/compare/v1.14.0...v1.15.0) (2026-11-30)
 
 * automated release update [skip ci] ([03f5ea0](https://github.com/gopad/gopad-infra/commit/03f5ea09b2a465806ea4e54562f98641638af5e4))
